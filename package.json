@@ -24,6 +24,6 @@
     "default.json"
   ],
   "dependencies": {
-    "renovate": "^44.115.13"
+    "renovate": "^45.4.0"
   }
 }
