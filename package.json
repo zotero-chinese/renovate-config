@@ -4,7 +4,7 @@
   "private": true,
   "author": "northword",
   "license": "MIT",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "homepage": "https://github.com/zotero-chinese/renovate-config#readme",
   "repository": {
     "type": "git",
@@ -24,6 +24,6 @@
     "default.json"
   ],
   "dependencies": {
-    "renovate": "^45.4.0"
+    "renovate": "^45.16.1"
   }
 }
